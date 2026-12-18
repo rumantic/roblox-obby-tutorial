@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.rbxl.lock
+.DS_Store
+Thumbs.db
